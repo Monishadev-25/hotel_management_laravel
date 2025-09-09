@@ -28,14 +28,8 @@
 
         <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
             <ul class="navbar-nav">
-                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
-                <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Rooms & Suites</a>
-                    <ul class="dropdown-menu">
-                        <li><a class="dropdown-item" href="#">Luxury Suite</a></li>
-                        <li><a class="dropdown-item" href="#">Deluxe Room</a></li>
-                    </ul>
-                </li>
+                <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="{{ url('/rooms') }}">Rooms</a></li>
                 <li class="nav-item dropdown">
                     <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Pages</a>
                     <ul class="dropdown-menu">

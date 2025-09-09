@@ -9,6 +9,7 @@ use App\Http\Controllers\Frontend\RoomTypeController;
 
 // Public site
 Route::get('/', [HomeController::class, 'index'])->name('home');
+Route::get('/rooms', [HomeController::class, 'rooms']);
 
 // Admin auth
 Route::prefix('admin')->group(function () {
@@ -29,4 +30,3 @@ Route::prefix('admin')->group(function () {
     });
 });
 
-Route::view('/rooms','web.room');
