@@ -27,14 +27,9 @@ class RoomType extends Model
         'price_per_night' => 'decimal:2',
     ];
 
-    /** Relations */
-    public function images()
+    public function bookings()
     {
-        return $this->hasMany(RoomTypeImage::class);
+        return $this->hasMany(Booking::class, 'room_type_id');
     }
 
-    public function availabilities()
-    {
-        return $this->hasMany(RoomTypeAvailability::class);
-    }
 }

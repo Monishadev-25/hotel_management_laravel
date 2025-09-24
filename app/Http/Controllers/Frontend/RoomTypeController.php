@@ -118,4 +118,5 @@ class RoomTypeController extends Controller
         return redirect('/admin/room-types/list')
                          ->with('success', 'Room type deleted successfully');
     }
+
 }
