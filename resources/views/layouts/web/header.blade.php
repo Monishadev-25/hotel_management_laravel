@@ -30,13 +30,15 @@
             <ul class="navbar-nav">
                 <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
                 <li class="nav-item"><a class="nav-link" href="{{ url('/rooms') }}">Rooms</a></li>
-                <!-- <li class="nav-item dropdown">
+                <!-- 
+                <li class="nav-item dropdown">
                     <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Pages</a>
                     <ul class="dropdown-menu">
                         <li><a class="dropdown-item" href="#">About Us</a></li>
                         <li><a class="dropdown-item" href="#">Gallery</a></li>
                     </ul>
-                </li> -->
+                </li> 
+                -->
                 <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
                 <li class="nav-item"><a class="nav-link" href="{{ url('/contact') }}">Contact</a></li>
                 <li class="nav-item">
@@ -57,7 +59,8 @@
 </nav>
 
 <!-- Page Header / Breadcrumb -->
-<!-- <section class="page-header text-white text-center d-flex align-items-center" style="background-image: url('{{ asset('images/header-bg.jpg') }}'); background-size: cover; background-position: center; height: 250px;">
+<!-- 
+<section class="page-header text-white text-center d-flex align-items-center" style="background-image: url('{{ asset('images/header-bg.jpg') }}'); background-size: cover; background-position: center; height: 250px;">
     <div class="container">
         <h1 class="display-5 fw-bold">@yield('page-title', 'Rooms')</h1>
         <nav aria-label="breadcrumb">
@@ -67,4 +70,5 @@
             </ol>
         </nav>
     </div>
-</section> -->
+</section> 
+-->
